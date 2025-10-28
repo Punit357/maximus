@@ -1,2 +1,3 @@
 newton loves apple.
-eintsein was jewish.
+eintsein was jewish.fst
+plancks constant
